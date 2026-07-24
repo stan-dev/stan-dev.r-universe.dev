@@ -48,5 +48,9 @@
   {
       "package": "posteriordb",
       "url": "https://github.com/stan-dev/posteriordb-r"
+  },
+  {
+      "package": "pkgdownconfig",
+      "url": "https://github.com/stan-dev/pkgdown-config"
   }
 ]
