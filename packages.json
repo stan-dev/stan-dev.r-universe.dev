@@ -52,5 +52,9 @@
   {
       "package": "pkgdownconfig",
       "url": "https://github.com/stan-dev/pkgdown-config"
+  },
+  {
+      "package": "priorsense",
+      "url": "https://github.com/stan-dev/priorsense"
   }
 ]
